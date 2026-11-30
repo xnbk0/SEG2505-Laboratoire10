@@ -1,0 +1,16 @@
+version: 2.1
+
+jobs:
+  hello-world:
+    docker:
+      - image: cimg/base:stable
+    steps:
+      - checkout
+      - run:
+          name: Hello CircleCI
+          command: echo "Hello, CircleCI!"
+
+workflows:
+  starter-workflow:
+    jobs:
+      - hello-world
